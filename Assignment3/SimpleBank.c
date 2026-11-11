@@ -5,8 +5,8 @@
 
 
 void checkBalance(double balance);
-int depositMoney();
-int withdrawMoney(double balance);
+double depositMoney();
+double withdrawMoney(double balance);
 int main()
 {
     printf("/***WELCOME TO OUR BANK***/\n");
@@ -69,7 +69,7 @@ void checkBalance(double balance){
 
 printf("Your balance is %.2fKsh\n",balance);
 }
-int depositMoney(){
+double depositMoney(){
     double deposit=0.0;
      printf("Please enter amount to deposit:");
        scanf("%lf",&deposit);
@@ -85,7 +85,7 @@ int depositMoney(){
     }
 
 }
-int withdrawMoney(double balance){
+double withdrawMoney(double balance){
     double amountWithdrawn =0.0;
     printf("Please enter amount to withdraw:");
     scanf("%lf", &amountWithdrawn);
